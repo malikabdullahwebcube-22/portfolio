@@ -63,7 +63,17 @@ export default function EducationAndContact() {
         <div className="mx-auto max-w-6xl px-4 sm:px-6">
           <div className="grid gap-10 rounded-3xl border border-slate-800/80 bg-[#0F1624]/70 p-6 sm:p-10 lg:grid-cols-12">
             <div className="lg:col-span-5">
-              <p className="font-mono text-xs uppercase tracking-widest text-indigo-400">Get in Touch</p>
+              <div className="mb-4 flex items-center gap-3.5">
+                <img
+                  src="/profile.jpg"
+                  alt={PROFILE.name}
+                  className="h-14 w-14 rounded-2xl border border-indigo-500/35 object-cover object-[50%_18%]"
+                />
+                <div>
+                  <p className="font-mono text-xs uppercase tracking-widest text-indigo-400">Get in Touch</p>
+                  <p className="text-sm font-semibold text-white">{PROFILE.name}</p>
+                </div>
+              </div>
               <h2 className="mt-2 text-3xl font-bold tracking-tight text-white">
                 Let&apos;s build your next SaaS or Shopify App.
               </h2>
