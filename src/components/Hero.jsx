@@ -82,7 +82,7 @@ export default function Hero() {
               <div className="relative overflow-hidden rounded-3xl border border-slate-800 bg-[#0F1624] p-2.5 shadow-2xl shadow-black/60">
                 <div className="relative overflow-hidden rounded-2xl">
                   <img
-                    src="/profile.jpg"
+                    src="/malik.jpg"
                     alt={PROFILE.name}
                     className="aspect-[4/5] w-full object-cover object-top"
                   />
